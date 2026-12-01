@@ -1,0 +1,69 @@
+{
+ "cipher": "Ballet-128/128",
+ "n": 128,
+ "key": 128,
+ "rounds": 13,
+ "weight": 78,
+ "per_round": [
+  5,
+  7,
+  1,
+  9,
+  2,
+  15,
+  1,
+  15,
+  2,
+  9,
+  1,
+  7,
+  4
+ ],
+ "plaintext": "0x4000008000402000084020180400200",
+ "round_outputs": [
+  "0x40200000000000100000000840201",
+  "0x10080020100800201000000",
+  "0x1008002000000000000008001008002",
+  "0x402100804021018000000080",
+  "0x40210080000200000000000040210180",
+  "0x2000007c0201007c0201000000000",
+  "0x7c02010008000000000000007c02010",
+  "0x800000100804001018040000000000",
+  "0x10080400000000000000000410180400",
+  "0x20108040201080400000004",
+  "0x2010804000000000002000002010804",
+  "0x844201000402010000020000",
+  "0x80000100844201000402010000002011"
+ ],
+ "convention": "paper/CLAASP: round_outputs[i] = output of round i, last round without branch swap; key difference 0",
+ "independent_check": {
+  "valid": true,
+  "total": 78,
+  "per_round": [
+   5,
+   7,
+   1,
+   9,
+   2,
+   15,
+   1,
+   15,
+   2,
+   9,
+   1,
+   7,
+   4
+  ],
+  "notes": []
+ },
+ "claasp_check": {
+  "le_78": "SATISFIABLE",
+  "le_77": "UNSATISFIABLE",
+  "claasp_weight_equals": true,
+  "claasp_commit": "f2239d6",
+  "checked": "2026-11-19T17:01:11"
+ },
+ "method": "splice closure (combine.py) over upstream trails + hub segments + earlier results",
+ "found": "2026-11-19T17:01:04",
+ "published_bound": 84
+}

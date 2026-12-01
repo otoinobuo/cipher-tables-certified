@@ -1,0 +1,7 @@
+000_L3 cnf_match=y proof_match=y bytes=308784
+000_L4 cnf_match=y proof_match=y bytes=744045
+000_L5 cnf_match=y proof_match=y bytes=7529696
+000_L6 cnf_match=y proof_match=y bytes=356464654
+100_x_w8ge12 cnf_match=y proof_match=y bytes=282757
+100_x_w1ge12 cnf_match=y proof_match=y bytes=2647451
+100_x_sumge19 cnf_match=y proof_match=y bytes=3214093

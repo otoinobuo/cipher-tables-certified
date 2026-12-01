@@ -1,0 +1,12 @@
+DDT value histogram (a!=0): [(0, 2489), (2, 1146), (4, 333), (6, 52), (8, 12)]
+row0: 64 0
+nonzero->zero possible: False
+main cubes 652 {2: 541, 4: 242, 6: 50}
+main clauses forbid exactly DDT==0 points: True 2552
+class 2 cubes cover exactly DDT==val: True 1146
+class 4 cubes cover exactly DDT==val: True 333
+class 6 cubes cover exactly DDT==val: True 52
+w6 0.4150374992788439 72+10*w6 76.15037499278844
+achievable weights in [76.1,76.2]: [76.1503749928]
+combos 23750 mismatch between encoded rule and 'w < 72+10*log2(4/3)': 0
+<class 'dict'> ['T15', 'T16', 'T17', 'T18', 'T19', 'T20', 'T21', 'T22']

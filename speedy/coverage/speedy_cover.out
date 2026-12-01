@@ -1,0 +1,4 @@
+SPEEDY-192 4 rounds, <=33 active: leaves 569, header mismatches 0, uncovered boxes 0 -> COVERED
+SPEEDY-192 3 rounds, <=22 active: leaves 40, header mismatches 0, uncovered boxes 0 -> COVERED
+SPEEDY-192 3 rounds, weight < 76.1503749: leaves 92, header mismatches 0, uncovered boxes 0 -> COVERED
+ALL COVERED

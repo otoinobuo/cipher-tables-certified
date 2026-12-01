@@ -1,0 +1,33 @@
+128 R12 w73 (published 75) b128_R12_w73_66922117.json
+    per_round [7, 1, 9, 2, 15, 1, 15, 2, 9, 1, 7, 4]
+    r0-11:up[30] R14w91 rounds 2-13 (73)
+128 R13 w78 (published 84) b128_R13_w78_57308697.json
+    per_round [5, 7, 1, 9, 2, 15, 1, 15, 2, 9, 1, 7, 4]
+    r0-12:up[30] R14w91 rounds 1-13 (78)
+128 R14 w90 (published 91) b128_R14_w90_31990725.json
+    per_round [5, 7, 1, 9, 2, 15, 1, 15, 2, 9, 2, 8, 3, 11]
+    r0-8:up[30] R14w91 rounds 1-9 (57) | r9:new(9) | r10:new(2) | r11:new(8) | r12:new(3) | r13:new(11)
+128 R15 w98 (published 105) b128_R15_w98_59835002.json
+    per_round [5, 7, 1, 9, 2, 15, 1, 15, 2, 9, 2, 13, 1, 13, 3]
+    r0-8:up[30] R14w91 rounds 1-9 (57) | r9:new(9) | r10:new(2) | r11:new(13) | r12:new(1) | r13:new(13) | r14:new(3)
+128 R16 w106 (published 127) b128_R16_w106_54138220.json
+    per_round [5, 7, 1, 9, 2, 15, 1, 15, 2, 9, 2, 14, 1, 15, 1, 7]
+    r0-8:up[30] R14w91 rounds 1-9 (57) | r9:new(9) | r10:new(2) | r11:new(14) | r12:new(1) | r13:new(15) | r14:new(1) | r15:new(7)
+256 R11 w65 (published 66) b256_R11_w65_24595975.json
+    per_round [6, 6, 2, 7, 6, 14, 7, 4, 2, 4, 7]
+    r0-9:up[34] R10w58 rounds 0-9 (58) | r10-10:up[11] R10w80 rounds 6-6 (7)
+256 R12 w78 (published 79) b256_R12_w78_25414312.json
+    per_round [12, 7, 5, 2, 1, 2, 15, 8, 13, 2, 5, 6]
+    r0-4:up[33] R14w102 rounds 0-4 (27) | r5-11:up[36] R11w66 rounds 4-10 (51)
+256 R13 w88 (published 89) b256_R13_w88_17799062.json
+    per_round [7, 5, 2, 1, 2, 15, 8, 13, 2, 11, 4, 9, 9]
+    r0-6:up[36] R11w66 rounds 0-6 (40) | r7-12:up[33] R14w102 rounds 8-13 (48)
+256 R14 w100 (published 102) b256_R14_w100_85711650.json
+    per_round [11, 6, 5, 2, 0, 2, 16, 7, 16, 2, 11, 4, 9, 9]
+    r0-5:up[13] R10w65 rounds 0-5 (26) | r6-13:up[38] R13w89 rounds 5-12 (74)
+256 R15 w114 (published 141) b256_R15_w114_41390629.json
+    per_round [14, 11, 6, 5, 2, 0, 2, 16, 7, 16, 2, 11, 4, 9, 9]
+    r0:new(14) | r1-6:up[16] R11w88 rounds 0-5 (26) | r7-14:up[38] R13w89 rounds 5-12 (74)
+256 R16 w130 (published 153) b256_R16_w130_38589598.json
+    per_round [14, 11, 6, 5, 2, 0, 2, 16, 7, 16, 4, 13, 6, 7, 8, 13]
+    r0:new(14) | r1-6:up[16] R11w88 rounds 0-5 (26) | r7-9:up[38] R13w89 rounds 5-7 (39) | r10:new(4) | r11:new(13) | r12:new(6) | r13:new(7) | r14:new(8) | r15:new(13)

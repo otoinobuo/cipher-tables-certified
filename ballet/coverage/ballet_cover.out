@@ -1,0 +1,10 @@
+== 128-20261123
+verified rows 348 CNFs 348 same set: True
+window lemmas L3..L7 with k = B-1, no constraints: True
+cube leaves 343 uncovered boxes 0
+ALL COVERED
+== 256-20261127
+verified rows 3274 CNFs 3274 same set: True
+window lemmas L3..L7 with k = B-1, no constraints: True
+cube leaves 3269 uncovered boxes 0
+ALL COVERED
