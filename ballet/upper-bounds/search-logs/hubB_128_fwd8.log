@@ -1,0 +1,110 @@
+{"state": "0x10000", "n": 128, "dir": "fwd", "e": 8, "known": 51, "status": "SAT", "k": 51, "optimal": true, "unknown_k": [], "secs": 4.0}
+{"state": "0x8000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": 81, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [60, 61, 62], "secs": 150.3}
+{"state": "0x80000000000000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": 70, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 127.9}
+{"state": "0x20000000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [62], "secs": 86.3}
+{"state": "0x40000", "n": 128, "dir": "fwd", "e": 8, "known": 51, "status": "SAT", "k": 51, "optimal": true, "unknown_k": [], "secs": 7.9}
+{"state": "0x80000000000000000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 144.1}
+{"state": "0x20000000000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [62], "secs": 87.9}
+{"state": "0x2000000000000000000000000010000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 45.8}
+{"state": "0x800000008000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 26.0}
+{"state": "0x80000000000000000000000080000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 20.8}
+{"state": "0x200000400000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 9.7}
+{"state": "0x80000000000000001000000008000", "n": 128, "dir": "fwd", "e": 8, "known": 59, "status": "SAT", "k": 47, "optimal": true, "unknown_k": [], "secs": 2.4}
+{"state": "0x1000000200080000000", "n": 128, "dir": "fwd", "e": 8, "known": 65, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [62], "secs": 121.9}
+{"state": "0x100000000000000000080040000", "n": 128, "dir": "fwd", "e": 8, "known": 40, "status": "SAT", "k": 40, "optimal": true, "unknown_k": [], "secs": 1.3}
+{"state": "0x2000004000000800000000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 50.1}
+{"state": "0x80000000000000000004000080", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 12.2}
+{"state": "0x20000040020000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 5.3}
+{"state": "0x200000000000000004000000020000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 48, "optimal": true, "unknown_k": [], "secs": 4.6}
+{"state": "0xe00000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 62, "optimal": false, "unknown_k": [59, 60, 61], "secs": 145.8}
+{"state": "0x400000000800000000000000040000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 59, "optimal": true, "unknown_k": [], "secs": 113.0}
+{"state": "0x2000000000000040000008000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 38.7}
+{"state": "0x804000100000001000000000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 110.2}
+{"state": "0x10000000201000000000000010000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 98.4}
+{"state": "0x40000000400e00000000", "n": 128, "dir": "fwd", "e": 8, "known": 49, "status": "SAT", "k": 49, "optimal": true, "unknown_k": [], "secs": 5.6}
+{"state": "0x20000000000000800400008002000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 143.0}
+{"state": "0x2010000400000044000000400000000", "n": 128, "dir": "fwd", "e": 8, "known": 95, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 54.1}
+{"state": "0x40000004804000000000000040000004", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 47.9}
+{"state": "0x80400000800000100002001000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 8.7}
+{"state": "0x20100000200000440000000400000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 14.0}
+{"state": "0x2000800000000000002010000000880", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 48, "optimal": true, "unknown_k": [], "secs": 33.4}
+{"state": "0x840000008400000000020100", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 48, "optimal": true, "unknown_k": [], "secs": 23.8}
+{"state": "0x84000000000000000080000184000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 53, "optimal": true, "unknown_k": [], "secs": 80.6}
+{"state": "0x4000000008000000000000003c0", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [59, 60, 61, 62], "secs": 208.8}
+{"state": "0x10080000020000000001000001008000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 55, "optimal": true, "unknown_k": [], "secs": 78.6}
+{"state": "0x20008040001008000000004000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 7.9}
+{"state": "0x440000000800000000800000044002", "n": 128, "dir": "fwd", "e": 8, "known": 46, "status": "SAT", "k": 46, "optimal": true, "unknown_k": [], "secs": 11.8}
+{"state": "0x100004200000840400000002000", "n": 128, "dir": "fwd", "e": 8, "known": 97, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 4.5}
+{"state": "0x400000000400000080000000400e", "n": 128, "dir": "fwd", "e": 8, "known": 58, "status": "SAT", "k": 57, "optimal": false, "unknown_k": [56], "secs": 171.7}
+{"state": "0x400010800000109000000008000", "n": 128, "dir": "fwd", "e": 8, "known": 71, "status": "SAT", "k": 60, "optimal": false, "unknown_k": [55, 56, 57, 58, 59], "secs": 290.0}
+{"state": "0x1080000020100000000000001090000", "n": 128, "dir": "fwd", "e": 8, "known": 84, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [58, 59, 60, 61, 62], "secs": 269.2}
+{"state": "0x10090000000000000000000014080040", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 55.2}
+{"state": "0x240000400200a0400000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 2.7}
+{"state": "0x400000800800100000021008000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 15.4}
+{"state": "0x20100000000000080000080420100", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 50, "optimal": true, "unknown_k": [], "secs": 44.9}
+{"state": "0x8040010080400100800000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 51, "optimal": true, "unknown_k": [], "secs": 24.2}
+{"state": "0x804001000000000000004000804001", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 55, "optimal": false, "unknown_k": [54], "secs": 112.9}
+{"state": "0x40200000000000100000000840201", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 50, "optimal": true, "unknown_k": [], "secs": 56.1}
+{"state": "0x10080020100800201000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 50, "optimal": true, "unknown_k": [], "secs": 36.5}
+{"state": "0x1008002000000000000008001008002", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 54, "optimal": true, "unknown_k": [], "secs": 97.1}
+{"state": "0x1100000002000000002000000110008", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 45, "optimal": true, "unknown_k": [], "secs": 8.9}
+{"state": "0x40200000000000000000001040201008", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 48, "optimal": true, "unknown_k": [], "secs": 21.6}
+{"state": "0x80020100800201000000010", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 50, "optimal": true, "unknown_k": [], "secs": 31.8}
+{"state": "0x8002010000000000008000008002010", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 55, "optimal": false, "unknown_k": [54], "secs": 162.0}
+{"state": "0x2202000004000000004000000220000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 43, "optimal": true, "unknown_k": [], "secs": 7.6}
+{"state": "0x4800108000021000000000080", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 16.5}
+{"state": "0x40000008040200080c020000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 55, "optimal": false, "unknown_k": [53, 54], "secs": 130.6}
+{"state": "0x80402000000000000000002080c0200", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [53, 54, 55, 56, 57, 58, 59, 60, 61, 62], "secs": 394.9}
+{"state": "0x800000100804001018040000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 51, "optimal": true, "unknown_k": [], "secs": 40.5}
+{"state": "0x10080400000000000000000410180400", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 54, "optimal": false, "unknown_k": [52, 53], "secs": 151.1}
+{"state": "0x8004001000008010110040000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 61, "optimal": false, "unknown_k": [59, 60], "secs": 138.8}
+{"state": "0x100000000200000440000080101100", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 128.0}
+{"state": "0x200804000001008004000040020080", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 41, "optimal": true, "unknown_k": [], "secs": 5.1}
+{"state": "0x10000400020008000000088001000044", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 44, "optimal": true, "unknown_k": [], "secs": 17.2}
+{"state": "0x10084020100840200000002", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [60, 61, 62], "secs": 186.4}
+{"state": "0x1008402000000000001000001008402", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 101.2}
+{"state": "0x422100800201008000010000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 13.0}
+{"state": "0x2000804400000880001000400200", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 3.3}
+{"state": "0x20108040201080400000004", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 151.8}
+{"state": "0x2010804000000000002000002010804", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [61, 62], "secs": 129.1}
+{"state": "0x844201000402010000020000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 6.6}
+{"state": "0x7c00000080000000000e", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [62], "secs": 135.0}
+{"state": "0x80000010140001208000200000020010", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 12.7}
+{"state": "0x20000044040080480010080000000004", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 12.6}
+{"state": "0x23e0000022000800001", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 61, "optimal": false, "unknown_k": [58, 59, 60], "secs": 220.3}
+{"state": "0x402100804021018000000080", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 52, "optimal": true, "unknown_k": [], "secs": 37.4}
+{"state": "0x40210080000200000000000040210180", "n": 128, "dir": "fwd", "e": 8, "known": 54, "status": "SAT", "k": 54, "optimal": true, "unknown_k": [], "secs": 62.8}
+{"state": "0x100804021018040200080000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 58, "optimal": false, "unknown_k": [54, 55, 56, 57], "secs": 210.8}
+{"state": "0x10080402200000000000000010180402", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [53, 54, 55, 56, 57, 58, 59, 60, 61, 62], "secs": 349.5}
+{"state": "0x8804003008040070000000000", "n": 128, "dir": "fwd", "e": 8, "known": 71, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [59, 60, 61, 62], "secs": 199.8}
+{"state": "0x2022010004400000004400200202000", "n": 128, "dir": "fwd", "e": 8, "known": 41, "status": "SAT", "k": 41, "optimal": true, "unknown_k": [], "secs": 8.6}
+{"state": "0x420000048040108000020008404000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 13.6}
+{"state": "0x80000010140000e08000200000020010", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 7.6}
+{"state": "0x12090000000100040020008010080040", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [60, 61, 62], "secs": 198.4}
+{"state": "0x80400100104000108442000000400000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 1.8}
+{"state": "0x80080010000401000080240200000210", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 21.7}
+{"state": "0x2000004000201008042010040200100", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 46, "optimal": true, "unknown_k": [], "secs": 8.3}
+{"state": "0x804000f0000000f000080000000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [53, 54, 55, 56, 57, 58, 59, 60, 61, 62], "secs": 380.6}
+{"state": "0xf00000002000000002000000f0000800", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [54, 55, 56, 57, 58, 59, 60, 61, 62], "secs": 396.3}
+{"state": "0x4000008000402000084020180400200", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 47, "optimal": true, "unknown_k": [], "secs": 20.1}
+{"state": "0x7c00010800000109000000008000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [56, 57, 58, 59, 60, 61, 62], "secs": 314.3}
+{"state": "0x8040402000004020100800200804", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 46, "optimal": true, "unknown_k": [], "secs": 19.5}
+{"state": "0x20000800000088880410804400000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 39.1}
+{"state": "0x10100000022020000022000001011008", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 39, "optimal": true, "unknown_k": [], "secs": 5.5}
+{"state": "0x20308040203080c000000040", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 59, "optimal": false, "unknown_k": [56, 57, 58], "secs": 152.3}
+{"state": "0x203080400001000000000000203080c0", "n": 128, "dir": "fwd", "e": 8, "known": 59, "status": "SAT", "k": 59, "optimal": false, "unknown_k": [58], "secs": 129.3}
+{"state": "0x80400300000802000100000080400700", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [58, 59, 60, 61, 62], "secs": 233.2}
+{"state": "0x80000010740000e08000200000020010", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 2.9}
+{"state": "0x20080200100900001408004002008020", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [60, 61, 62], "secs": 165.6}
+{"state": "0x20080200120900001008004002008020", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [59, 60, 61, 62], "secs": 229.5}
+{"state": "0x10004404108044001080400200080", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 88.4}
+{"state": "0x40410804804001000040000040010804", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 22.8}
+{"state": "0x23e00000400000003c000000220", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "SAT", "k": 58, "optimal": false, "unknown_k": [54, 55, 56, 57], "secs": 208.6}
+{"state": "0x42210080400000808000100802010080", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 10.3}
+{"state": "0x84420100800001000000201104020100", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 11.3}
+{"state": "0x80000008000200111040000088804108", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 13.7}
+{"state": "0x2001184002000a080005010400000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 1.5}
+{"state": "0x20080200110c00041108004400000020", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 17.3}
+{"state": "0x110c00040a0000080000000111080044", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": true, "unknown_k": [], "secs": 4.8}
+{"state": "0x802000003c0220200c02201000000", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [57, 58, 59, 60, 61, 62], "secs": 254.1}
+{"state": "0x3c02200008004400000000200c022", "n": 128, "dir": "fwd", "e": 8, "known": null, "status": "NONE_UP_TO", "k": 62, "optimal": false, "unknown_k": [56, 57, 58, 59, 60, 61, 62], "secs": 320.2}

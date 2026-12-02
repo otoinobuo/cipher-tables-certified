@@ -1,0 +1,12 @@
+{"state": "0x804000000000001000000000000000100000000000000000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "NONE_UP_TO", "k": 35, "optimal": true, "unknown_k": [], "secs": 0.2}
+{"state": "0x10000000000000002010000000000000000000000000000010000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "NONE_UP_TO", "k": 35, "optimal": true, "unknown_k": [], "secs": 0.2}
+{"state": "0x420000000000000080400000000000800000000000000000400000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 31, "optimal": true, "unknown_k": [], "secs": 0.1}
+{"state": "0x20100000000000442000000000000004000000000000000000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 27, "optimal": true, "unknown_k": [], "secs": 0.1}
+{"state": "0xe0100000000000042000000000000004000000000000000000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "NONE_UP_TO", "k": 35, "optimal": true, "unknown_k": [], "secs": 0.1}
+{"state": "0x420000000000000380400000000000800000000000000000400000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 29, "optimal": true, "unknown_k": [], "secs": 0.1}
+{"state": "0x804000000001011000000000002000100000000000000080000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 32, "optimal": true, "unknown_k": [], "secs": 0.2}
+{"state": "0x4420000000000080480400000000100800000000000000000400000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 24, "optimal": true, "unknown_k": [], "secs": 0.0}
+{"state": "0x3804000000001011000000000002100100000000000000080000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 31, "optimal": true, "unknown_k": [], "secs": 0.0}
+{"state": "0x10110000000000002002010000000400000000000000800210010000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 35, "optimal": true, "unknown_k": [], "secs": 0.1}
+{"state": "0xf000000000000000e0100000000000000000000000000000f0000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 30, "optimal": true, "unknown_k": [], "secs": 0.0}
+{"state": "0x10110000000000202002010000000400000000000000840200010000000000", "n": 256, "dir": "bwd", "e": 5, "known": null, "status": "SAT", "k": 34, "optimal": true, "unknown_k": [], "secs": 0.1}

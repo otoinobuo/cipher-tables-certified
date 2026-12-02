@@ -1,0 +1,32 @@
+{"n": 128, "p": 2, "t": 0, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 703.3}
+{"n": 128, "p": 2, "t": 1, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 637.0}
+{"n": 128, "p": 2, "t": 2, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 591.3}
+{"n": 128, "p": 2, "t": 3, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 577.7}
+{"n": 128, "p": 2, "t": 4, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 567.6}
+{"n": 128, "p": 2, "t": 5, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 624.1}
+{"n": 128, "p": 2, "t": 6, "status": "SAT", "k": 18, "optimal": true, "unknown_k": [], "secs": 16.2, "unroll": {"2": 38, "3": 58, "4": 76, "5": 95, "6": 115, "7": 135, "8": 155, "9": 175, "10": 195, "11": 215}}
+{"n": 128, "p": 2, "t": 7, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 575.0}
+{"n": 128, "p": 2, "t": 8, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [25, 26, 27, 28, 29, 30], "secs": 461.2}
+{"n": 128, "p": 2, "t": 9, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 424.2}
+{"n": 128, "p": 2, "t": 10, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 401.7}
+{"n": 128, "p": 2, "t": 11, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 412.8}
+{"n": 128, "p": 2, "t": 12, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 407.0}
+{"n": 128, "p": 2, "t": 13, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [25, 26, 27, 28, 29, 30], "secs": 455.2}
+{"n": 128, "p": 2, "t": 14, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 600.9}
+{"n": 128, "p": 2, "t": 15, "status": "SAT", "k": 17, "optimal": true, "unknown_k": [], "secs": 8.5, "unroll": {"2": 37, "3": 57, "4": 77, "5": 97, "6": 117, "7": 137}}
+{"n": 128, "p": 2, "t": 16, "status": "SAT", "k": 28, "optimal": false, "unknown_k": [23, 24, 25, 26, 27], "secs": 416.1, "unroll": {"2": 57, "3": 85, "4": 114, "5": 142, "6": 171, "7": 199, "8": 228, "9": 256, "10": 285, "11": 313}}
+{"n": 128, "p": 2, "t": 17, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [24, 25, 26, 27, 28, 29, 30], "secs": 501.8}
+{"n": 128, "p": 2, "t": 18, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [24, 25, 26, 27, 28, 29, 30], "secs": 532.8}
+{"n": 128, "p": 2, "t": 19, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 582.1}
+{"n": 128, "p": 2, "t": 20, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 647.4}
+{"n": 128, "p": 2, "t": 21, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 631.0}
+{"n": 128, "p": 2, "t": 22, "status": "SAT", "k": 21, "optimal": true, "unknown_k": [], "secs": 68.2, "unroll": {"2": 44, "3": 67}}
+{"n": 128, "p": 2, "t": 23, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 658.8}
+{"n": 128, "p": 2, "t": 24, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 702.3}
+{"n": 128, "p": 2, "t": 25, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 679.1}
+{"n": 128, "p": 2, "t": 26, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 758.1}
+{"n": 128, "p": 2, "t": 27, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 761.3}
+{"n": 128, "p": 2, "t": 28, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 695.4}
+{"n": 128, "p": 2, "t": 29, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 625.0}
+{"n": 128, "p": 2, "t": 30, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 715.1}
+{"n": 128, "p": 2, "t": 31, "status": "SAT", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29], "secs": 585.8, "unroll": {}}

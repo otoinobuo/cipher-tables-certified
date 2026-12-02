@@ -4,7 +4,7 @@ Each header records the generator arguments (--sums, --pattern, --pairge) from w
 A leaf is a box: for some layer sets S, lo <= sum_{k in S} x_k <= hi (x_k = active S-boxes in layer k, 0-based).
 Coverage is checked conservatively: every layer set is treated as an independent coordinate, the axis of each
 coordinate is cut at all interval ends, and every elementary segment must be covered by some leaf. Points with
-x_0 = 0 are excluded by the unit clause act[0][0] present in every CNF (sym=True), which is checked too.
+x_0 = 0 are excluded by the unit clause act[0][0] that the generator writes into every CNF (sym=True); that each CNF is exactly the generator output for its header is checked by speedy/model-check/enccheck_speedy.py.
 Usage: speedy_cover.py BASE   (prints one line per bound and exits non-zero on any gap)."""
 import sys, os, re, gzip, json, glob
 BASE = sys.argv[1]

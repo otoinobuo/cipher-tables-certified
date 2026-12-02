@@ -1,0 +1,7 @@
+start 256 R9 w48 [6, 3, 2, 9, 7, 7, 2, 6, 6]
+  L=7 i=0 done 0.5s (last k tried 35, status UNSAT)
+  L=7 i=1 done 0.0s (last k tried 35, status UNSAT)
+  L=7 i=2 done 0.1s (last k tried 38, status UNSAT)
+  L=8 i=0 done 1.8s (last k tried 41, status UNSAT)
+  L=8 i=1 done 0.5s (last k tried 41, status UNSAT)
+final 256 R9 w48 [6, 3, 2, 9, 7, 7, 2, 6, 6]

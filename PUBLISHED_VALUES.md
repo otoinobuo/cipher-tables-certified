@@ -9,11 +9,13 @@ The same paper is ePrint 2026/501, which has three revisions; we did not compare
 
 | Cipher | Rounds | Published weight | Status in the table | Ours |
 |---|---|---|---|---|
+| 128/128 | 3, 4, 5, 6, 7 | 2, 6, 10, 19, 26 | optimal | the window bounds B3..B7 we use; each proved again (window lemmas) |
 | 128/128 | 8 | 37 | optimal | 37, certified |
 | 128/128 | 10, 11 | 57, 64 | upper bound | unchanged |
 | 128/128 | 12, 13, 14 | 75, 84, 91 | upper bound | 73, 78, 90 |
 | 128/128 | 15 | 105 (pre-proceedings); 100 in the authors' SAC 2026 slides | upper bound | 98 |
 | 128/128 | 16 | 127 | upper bound | 106 |
+| 256/256 | 3, 4, 5, 6, 7 | 2, 6, 10, 19, 26 | optimal | the same window bounds, proved again in the 256-bit model |
 | 256/256 | 8 | 38 | optimal | 38, certified |
 | 256/256 | 9, 10 | 48, 58 | upper bound | unchanged |
 | 256/256 | 11–16 | 66, 79, 89, 102, 141, 153 | upper bound | 65, 78, 88, 100, 114, 130 |

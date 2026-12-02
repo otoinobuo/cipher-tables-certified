@@ -1,0 +1,11 @@
+start 128 R10 w57 [4, 2, 3, 8, 16, 7, 6, 1, 5, 5]
+  L=7 i=0 done 2.9s (last k tried 45, status UNSAT)
+  L=7 i=1 done 0.1s (last k tried 42, status UNSAT)
+  L=7 i=2 done 0.1s (last k tried 45, status UNSAT)
+  L=7 i=3 done 0.9s (last k tried 47, status UNSAT)
+  L=8 i=0 done 3.8s (last k tried 46, status UNSAT)
+  L=8 i=1 done 0.5s (last k tried 47, status UNSAT)
+  L=8 i=2 done 2.3s (last k tried 50, status UNSAT)
+  L=9 i=0 done 23.3s (last k tried 51, status UNSAT)
+  L=9 i=1 done 4.2s (last k tried 52, status UNSAT)
+final 128 R10 w57 [4, 2, 3, 8, 16, 7, 6, 1, 5, 5]

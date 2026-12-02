@@ -1,0 +1,11 @@
+Wed Dec  2 08:49:40 AM JST 2026
+SPEEDY: instances 707 {'T1': 560, 'T2': 40, 'T3': 92, 'TEST': 1, 'lemma': 5, 'sp4': 9}, counter clauses 117804588 (valid 115968120, constraints 1836468; interval test and enumeration agreed on 117541468), failing instances 0 -> OK
+
+real	3m32.155s
+user	0m0.307s
+sys	0m0.059s
+SPEEDY mutant=tot_up: instances 4 {'T1': 1, 'T3': 1, 'lemma': 1, 'sp4': 1}, counter clauses 542610 (valid 532895, constraints 9715; interval test and enumeration agreed on 539750), failing instances 3 -> PROBLEMS
+SPEEDY mutant=window_lb: instances 4 {'T1': 1, 'T3': 1, 'lemma': 1, 'sp4': 1}, counter clauses 541534 (valid 532524, constraints 9010; interval test and enumeration agreed on 538674), failing instances 4 -> PROBLEMS
+SPEEDY mutant=sinz: instances 4 {'T1': 1, 'T3': 1, 'lemma': 1, 'sp4': 1}, counter clauses 528354 (valid 519300, constraints 9054; interval test and enumeration agreed on 525494), failing instances 4 -> PROBLEMS
+SPEEDY mutant=wlt: instances 4 {'T1': 1, 'T3': 1, 'lemma': 1, 'sp4': 1}, counter clauses 542394 (valid 533604, constraints 8790; interval test and enumeration agreed on 539750), failing instances 1 -> PROBLEMS
+Wed Dec  2 08:54:42 AM JST 2026

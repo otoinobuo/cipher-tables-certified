@@ -1,0 +1,23 @@
+Wed Dec  2 08:43:54 AM JST 2026
+queue /home/otoi/exp_runs/ballet-r8-128-20261123: instances 348, counter clauses 32774638 (valid under the intended meaning 32765618, constraints 9020), failing instances 0 -> OK
+
+real	0m27.342s
+user	0m0.089s
+sys	0m0.020s
+queue /home/otoi/exp_runs/ballet-r8-256-20261127: instances 3274, counter clauses 497686604 (valid under the intended meaning 497591773, constraints 94831), failing instances 0 -> OK
+
+real	7m37.400s
+user	0m0.387s
+sys	0m0.115s
+wt /home/otoi/exp_runs/ballet-window-transfer-20261201: instances 40, counter clauses 4948320 (valid under the intended meaning 4948240, constraints 80), failing instances 0 -> OK
+
+real	0m7.973s
+user	0m0.064s
+sys	0m0.017s
+queue /home/otoi/exp_runs/ballet-r8-128-20261123 mutant=merge_up: instances 12, counter clauses 760316 (valid under the intended meaning 757478, constraints 2838), failing instances 11 -> PROBLEMS
+wt /home/otoi/exp_runs/ballet-window-transfer-20261201 mutant=merge_up: instances 6, counter clauses 571500 (valid under the intended meaning 569832, constraints 1668), failing instances 6 -> PROBLEMS
+queue /home/otoi/exp_runs/ballet-r8-128-20261123 mutant=window_B: instances 12, counter clauses 760316 (valid under the intended meaning 760144, constraints 172), failing instances 7 -> PROBLEMS
+wt /home/otoi/exp_runs/ballet-window-transfer-20261201 mutant=window_B: instances 6, counter clauses 571500 (valid under the intended meaning 571488, constraints 12), failing instances 0 -> OK
+queue /home/otoi/exp_runs/ballet-r8-128-20261123 mutant=cons_hi: instances 12, counter clauses 760316 (valid under the intended meaning 760144, constraints 164), failing instances 12 -> PROBLEMS
+wt /home/otoi/exp_runs/ballet-window-transfer-20261201 mutant=cons_hi: instances 6, counter clauses 571500 (valid under the intended meaning 571488, constraints 12), failing instances 6 -> PROBLEMS
+Wed Dec  2 08:52:20 AM JST 2026

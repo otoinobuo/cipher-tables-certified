@@ -1,0 +1,16 @@
+start 256 R11 w65 [6, 6, 2, 7, 6, 14, 7, 4, 2, 4, 7]
+  L=7 i=0 done 0.7s (last k tried 47, status UNSAT)
+  L=7 i=1 done 0.0s (last k tried 45, status UNSAT)
+  L=7 i=2 done 0.0s (last k tried 41, status UNSAT)
+  L=7 i=3 done 0.0s (last k tried 43, status UNSAT)
+  L=7 i=4 done 0.3s (last k tried 43, status UNSAT)
+  L=8 i=0 done 2.5s (last k tried 51, status UNSAT)
+  L=8 i=1 done 0.1s (last k tried 47, status UNSAT)
+  L=8 i=2 done 0.0s (last k tried 45, status UNSAT)
+  L=8 i=3 done 2.5s (last k tried 50, status UNSAT)
+  L=9 i=0 done 5.4s (last k tried 53, status UNSAT)
+  L=9 i=1 done 0.5s (last k tried 51, status UNSAT)
+  L=9 i=2 done 7.6s (last k tried 52, status UNSAT)
+  L=10 i=0 done 15.6s (last k tried 57, status UNSAT)
+  L=10 i=1 done 30.3s (last k tried 58, status UNSAT)
+final 256 R11 w65 [6, 6, 2, 7, 6, 14, 7, 4, 2, 4, 7]

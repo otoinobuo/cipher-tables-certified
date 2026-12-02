@@ -1,0 +1,3 @@
+{"state": "0x11111080020220100020200081150000", "n": 128, "dir": "bwd", "e": 6, "known": null, "status": "NONE_UP_TO", "k": 64, "optimal": true, "unknown_k": [], "secs": 2.2}
+{"state": "0x2022010004400000004400200202000", "n": 128, "dir": "bwd", "e": 6, "known": null, "status": "NONE_UP_TO", "k": 64, "optimal": true, "unknown_k": [], "secs": 2.8}
+{"state": "0x440000000800000000800000044002", "n": 128, "dir": "bwd", "e": 6, "known": null, "status": "NONE_UP_TO", "k": 64, "optimal": true, "unknown_k": [], "secs": 33.8}

@@ -1,0 +1,64 @@
+{"n": 256, "p": 2, "t": 0, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 629.7}
+{"n": 256, "p": 2, "t": 1, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 575.6}
+{"n": 256, "p": 2, "t": 2, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 578.3}
+{"n": 256, "p": 2, "t": 3, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [24, 25, 26, 27, 28, 29, 30], "secs": 563.6}
+{"n": 256, "p": 2, "t": 4, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [25, 26, 27, 28, 29, 30], "secs": 478.7}
+{"n": 256, "p": 2, "t": 5, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 617.8}
+{"n": 256, "p": 2, "t": 6, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 674.8}
+{"n": 256, "p": 2, "t": 7, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [24, 25, 26, 27, 28, 29, 30], "secs": 510.3}
+{"n": 256, "p": 2, "t": 8, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 430.2}
+{"n": 256, "p": 2, "t": 9, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 435.6}
+{"n": 256, "p": 2, "t": 10, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 420.6}
+{"n": 256, "p": 2, "t": 11, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [25, 26, 27, 28, 29, 30], "secs": 477.5}
+{"n": 256, "p": 2, "t": 12, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [25, 26, 27, 28, 29, 30], "secs": 461.2}
+{"n": 256, "p": 2, "t": 13, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [26, 27, 28, 29, 30], "secs": 441.0}
+{"n": 256, "p": 2, "t": 14, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [24, 25, 26, 27, 28, 29, 30], "secs": 520.9}
+{"n": 256, "p": 2, "t": 15, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 678.9}
+{"n": 256, "p": 2, "t": 16, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 572.7}
+{"n": 256, "p": 2, "t": 17, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [24, 25, 26, 27, 28, 29, 30], "secs": 523.5}
+{"n": 256, "p": 2, "t": 18, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 555.4}
+{"n": 256, "p": 2, "t": 19, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 594.5}
+{"n": 256, "p": 2, "t": 20, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [23, 24, 25, 26, 27, 28, 29, 30], "secs": 595.0}
+{"n": 256, "p": 2, "t": 21, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 637.0}
+{"n": 256, "p": 2, "t": 22, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 628.5}
+{"n": 256, "p": 2, "t": 23, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 733.7}
+{"n": 256, "p": 2, "t": 24, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 732.9}
+{"n": 256, "p": 2, "t": 25, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 659.9}
+{"n": 256, "p": 2, "t": 26, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 749.3}
+{"n": 256, "p": 2, "t": 27, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 786.2}
+{"n": 256, "p": 2, "t": 28, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 767.6}
+{"n": 256, "p": 2, "t": 29, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 833.0}
+{"n": 256, "p": 2, "t": 30, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 748.1}
+{"n": 256, "p": 2, "t": 31, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 812.9}
+{"n": 256, "p": 2, "t": 32, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 781.6}
+{"n": 256, "p": 2, "t": 33, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 815.5}
+{"n": 256, "p": 2, "t": 34, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 835.1}
+{"n": 256, "p": 2, "t": 35, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 827.3}
+{"n": 256, "p": 2, "t": 36, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 797.7}
+{"n": 256, "p": 2, "t": 37, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 796.2}
+{"n": 256, "p": 2, "t": 38, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 667.3}
+{"n": 256, "p": 2, "t": 39, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 752.3}
+{"n": 256, "p": 2, "t": 40, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 797.3}
+{"n": 256, "p": 2, "t": 41, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 722.2}
+{"n": 256, "p": 2, "t": 42, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 738.6}
+{"n": 256, "p": 2, "t": 43, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 858.6}
+{"n": 256, "p": 2, "t": 44, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 685.4}
+{"n": 256, "p": 2, "t": 45, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 651.0}
+{"n": 256, "p": 2, "t": 46, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 757.1}
+{"n": 256, "p": 2, "t": 47, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 681.9}
+{"n": 256, "p": 2, "t": 48, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 806.2}
+{"n": 256, "p": 2, "t": 49, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 832.8}
+{"n": 256, "p": 2, "t": 50, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 697.3}
+{"n": 256, "p": 2, "t": 51, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 828.2}
+{"n": 256, "p": 2, "t": 52, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 748.3}
+{"n": 256, "p": 2, "t": 53, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 853.9}
+{"n": 256, "p": 2, "t": 54, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 795.9}
+{"n": 256, "p": 2, "t": 55, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 842.4}
+{"n": 256, "p": 2, "t": 56, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 814.1}
+{"n": 256, "p": 2, "t": 57, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 762.3}
+{"n": 256, "p": 2, "t": 58, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 711.0}
+{"n": 256, "p": 2, "t": 59, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 827.5}
+{"n": 256, "p": 2, "t": 60, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 673.9}
+{"n": 256, "p": 2, "t": 61, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 707.7}
+{"n": 256, "p": 2, "t": 62, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 625.4}
+{"n": 256, "p": 2, "t": 63, "status": "NONE_UP_TO", "k": 30, "optimal": false, "unknown_k": [22, 23, 24, 25, 26, 27, 28, 29, 30], "secs": 645.4}

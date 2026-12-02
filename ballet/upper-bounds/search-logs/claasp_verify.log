@@ -1,0 +1,7 @@
+FOUND_Ballet128_R14_w90.json {'le_90': 'SATISFIABLE', 'le_89': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T17:07:18'}
+FOUND_Ballet128_R15_w100.json {'le_100': 'SATISFIABLE', 'le_99': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T17:07:19'}
+FOUND_Ballet128_R16_w112.json {'le_112': 'SATISFIABLE', 'le_111': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T17:07:20'}
+FOUND_Ballet256_R16_w130.json {'le_130': 'SATISFIABLE', 'le_129': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T17:07:23'}
+FOUND_Ballet256_R16_w131.json {'le_131': 'SATISFIABLE', 'le_130': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T17:07:25'}
+FOUND_Ballet128_R15_w98.json {'le_98': 'SATISFIABLE', 'le_97': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T19:07:27'}
+FOUND_Ballet128_R16_w106.json {'le_106': 'SATISFIABLE', 'le_105': 'UNSATISFIABLE', 'claasp_weight_equals': True, 'claasp_commit': 'f2239d6', 'checked': '2026-11-19T19:37:28'}

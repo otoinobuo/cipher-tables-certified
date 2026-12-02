@@ -1,0 +1,6 @@
+upstream 128/128 8R trail fixed in CLAASP model, weight<=37: SATISFIABLE (0.0s)
+upstream 128/128 8R trail fixed in CLAASP model, weight<=36: UNSATISFIABLE (0.0s)
+upstream 128/128 9R trail fixed in CLAASP model, weight<=46: SATISFIABLE (0.0s)
+upstream 128/128 9R trail fixed in CLAASP model, weight<=45: UNSATISFIABLE (0.0s)
+upstream 256/256 8R trail fixed in CLAASP model, weight<=38: SATISFIABLE (0.0s)
+upstream 256/256 8R trail fixed in CLAASP model, weight<=37: UNSATISFIABLE (0.0s)

@@ -1,0 +1,7 @@
+{"state": "0x11111080020220100020200081150000", "n": 128, "dir": "fwd", "e": 7, "known": null, "status": "SAT", "k": 31, "optimal": true, "unknown_k": [], "secs": 0.1}
+{"state": "0x2022010004400000004400200202000", "n": 128, "dir": "fwd", "e": 7, "known": 26, "status": "SAT", "k": 26, "optimal": true, "unknown_k": [], "secs": 0.0}
+{"state": "0x440000000800000000800000044002", "n": 128, "dir": "fwd", "e": 7, "known": 35, "status": "SAT", "k": 35, "optimal": true, "unknown_k": [], "secs": 0.8}
+{"state": "0x80000000000000001000000008000", "n": 128, "dir": "fwd", "e": 7, "known": 41, "status": "SAT", "k": 41, "optimal": true, "unknown_k": [], "secs": 0.6}
+{"state": "0x10000", "n": 128, "dir": "fwd", "e": 7, "known": 57, "status": "SAT", "k": 45, "optimal": true, "unknown_k": [], "secs": 0.7}
+{"state": "0x8000000000000000", "n": 128, "dir": "fwd", "e": 7, "known": 51, "status": "SAT", "k": 51, "optimal": true, "unknown_k": [], "secs": 3.6}
+{"state": "0x1000000200080000000", "n": 128, "dir": "fwd", "e": 7, "known": 79, "status": "SAT", "k": 60, "optimal": true, "unknown_k": [], "secs": 19.4}
