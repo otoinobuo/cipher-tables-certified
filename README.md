@@ -1,7 +1,7 @@
-# Certified and improved differential-characteristic tables for Ballet and SPEEDY-192: artifact
+# Encryption security of Ballet and SPEEDY-192: certified and improved differential-characteristic tables (artifact)
 
 This repository contains the scripts, records and checks behind the report
-"Certified and improved differential-characteristic tables for Ballet and SPEEDY-192"
+"Encryption security of Ballet and SPEEDY-192: certified and improved differential-characteristic tables"
 (Nobuo Otoi, ba-cybersecurity.com, 2026).
 
 The DRAT proofs (several terabytes) are not included. They were checked with `drat-trim`, then deleted.
@@ -69,4 +69,4 @@ The scripts contain the absolute paths of the machine they ran on (`/home/otoi/.
 ## Scope
 
 All results concern single-key characteristics (zero key difference) under the Markov assumption. They are not attacks.
-The five-round SPEEDY-192 computation is still running and is not part of this artifact.
+The five-round SPEEDY-192 computation is not finished and is not part of this artifact.
